@@ -1,0 +1,13 @@
+﻿:: Setting Up the Project ::
+:
+executing the following commands in the Package Manager Console.
+ 
+Install-Package Microsoft.EntityFrameworkCore.SqlServer -Version 9.0.11
+Install-Package Microsoft.EntityFrameworkCore.Tools  -Version 9.0.11
+
+
+:: Creating Validation Attributes ::
+:
+The Custom validation attributes ensure that the data entered by users meets specific criteria beyond standard validation rules. 
+They enforce business logic and maintain data integrity. 
+
