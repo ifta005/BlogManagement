@@ -11,3 +11,8 @@ Install-Package Microsoft.EntityFrameworkCore.Tools  -Version 9.0.11
 The Custom validation attributes ensure that the data entered by users meets specific criteria beyond standard validation rules. 
 They enforce business logic and maintain data integrity. 
 
+:: Creating DbContext ::
+:
+DbContext is the primary class for interacting with the database using Entity Framework Core. 
+It manages the database connections, model configurations, and data operations.
+
