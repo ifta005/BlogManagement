@@ -16,3 +16,12 @@ They enforce business logic and maintain data integrity.
 DbContext is the primary class for interacting with the database using Entity Framework Core. 
 It manages the database connections, model configurations, and data operations.
 
+:: View Model ::
+:
+ViewModels are specialized classes designed to encapsulate and transfer data between the controllers and the views. 
+They often combine multiple models or include additional properties needed for rendering views. 
+
+
+:: View Components ::
+:
+View Components are reusable components in ASP.NET Core MVC that encapsulate rendering logic and can be invoked from views.

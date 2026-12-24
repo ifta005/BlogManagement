@@ -1,2 +1,11 @@
-﻿<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+﻿
+@* Adds functionality to validate form inputs based on defined rules. *@
+<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+
+@*  Bridges the gap between server-side validation attributes and client-side validation. *@
 <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+
+
+@* This Partial view includes the client-side validation scripts to enable real-time form validation, 
+enhancing user experience by providing immediate feedback on form inputs. 
+This can be included in any view that contains forms requiring validation, promoting consistency, and reducing code duplication. *@

@@ -1,3 +1,6 @@
+using BlogManagementApp.Data;
+using Microsoft.EntityFrameworkCore;
+
 namespace BlogManagementApp
 {
     public class Program
@@ -8,6 +11,9 @@ namespace BlogManagementApp
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            // Register BlogManagementDBContext
+            builder.Services.AddDbContext<BlogManagementDBContext>(options =>
+                options.UseSqlServer(builder.Configuration.GetConnectionString("BlogManagementDBConnection")));
 
             var app = builder.Build();
 

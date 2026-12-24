@@ -42,9 +42,9 @@ namespace BlogManagementApp.Data
 
             // Seed Authors
             modelBuilder.Entity<Author>().HasData(
-                new Author { Id = 1, Name = "Pranaya Rout", Email = "Pranaya.Rout@example.com" },
-                new Author { Id = 2, Name = "Rakesh Kumar", Email = "Rakesh.Kumar@example.com" },
-                new Author { Id = 3, Name = "Hina Sharma", Email = "Hina.Sharma@example.com" }
+                new Author { Id = 1, Name = "Ifta Khar", Email = "iftakharalm@example.com" },
+                new Author { Id = 2, Name = "Jenni Lawrence", Email = "Jenni.lawrance@example.com" },
+                new Author { Id = 3, Name = "Paul Peter", Email = "Paul.Peter@example.com" }
                 //You can add more authors as needed by extending the HasData method
             );
         }
